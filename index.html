@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C# Kontrolleri Rehberi — Etkileşimli Ders & Cheat Sheet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+      <button id="menu-toggle" class="icon-btn" type="button" aria-label="Menüyü aç">☰</button>
+      <span class="mobile-title">C# Kontrolleri Rehberi</span>
+      <button id="theme-toggle-mobile" class="icon-btn" type="button" aria-label="Tema değiştir">🌙</button>
+    </header>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-badge">C#</div>
+          <div>
+            <h1 class="brand-title">C# Kontrolleri</h1>
+            <p class="brand-sub">Bölüm 10 · Sıfırdan Öğren & Cheat Sheet</p>
+          </div>
+        </div>
+        <button id="theme-toggle" class="icon-btn" type="button" title="Karanlık / Aydınlık Mod" aria-label="Tema değiştir">🌙</button>
+      </div>
+
+      <!-- Global Search -->
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="global-search"
+          class="search-input"
+          placeholder="Özellik, metot, tuzak ara... (örn: Focus)"
+          autocomplete="off"
+        >
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+
+      <!-- Progress -->
+      <div class="progress-card">
+        <div class="progress-row">
+          <span>Öğrenme İlerlemesi</span>
+          <strong id="progress-text">0 / 12</strong>
+        </div>
+        <div class="progress-track">
+          <div id="progress-bar" class="progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <!-- Navigation List -->
+      <nav aria-label="Konu Listesi" class="nav-scroll">
+        <ul id="nav-list" class="nav-list"></ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="reset-progress-btn" class="text-btn" type="button">İlerlemeyi sıfırla</button>
+        <span class="offline-pill">● Çevrimdışı Hazır</span>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main-content">
+      <div class="content-inner">
+        <div id="view-container"></div>
+
+        <!-- Bottom Navigation Bar -->
+        <footer id="bottom-nav" class="bottom-nav">
+          <button id="prev-btn" class="nav-step-btn" type="button">← Önceki Konu</button>
+          <button id="complete-btn" class="complete-btn" type="button">Bu Konuyu Anladım ✓</button>
+          <button id="next-btn" class="nav-step-btn primary" type="button">Sonraki Konu →</button>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <!-- Scripts loaded sequentially for zero-CORS file:// compatibility -->
+  <script src="data.js"></script>
+  <script src="playgrounds.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
